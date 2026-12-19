@@ -98,7 +98,7 @@ while True:
 
     # ---- HZ OFFSETS FOR THE 4 MODULES WITH HZ ----
     hz1 = 2
-    hz2 = 7
+    hz2 = random.randint(7000, 500000)
     hz3 = 4
     hz4 = 3
 

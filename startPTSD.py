@@ -10,8 +10,8 @@ import os
 PHI = 0.6180339887498949
 TOTAL_MODULES = 9                      # now 9 modules (5 base + 4 hz)
 LOCK_CHANGE_INTERVAL = 3               # iterations before switching locked module
-MICRO_DWELL_MIN = 0.0001
-MICRO_DWELL_MAX = 0.001
+MICRO_DWELL_MIN = 0.00005
+MICRO_DWELL_MAX = 0.0001
 OFFSET = 500_000                       # fixed offset for hz calculations
 
 # ----------------------------
@@ -99,7 +99,7 @@ while True:
     # ---- HZ OFFSETS FOR THE 4 MODULES WITH HZ ----
     hz1 = 120
     hz2 = 5
-    hz3 = 430
+    hz3 = random.randint(5410, 800000)
     hz4 = 420
 
     # ---- DEFINE ROLES (5 base-only + 4 with hz offset) ----

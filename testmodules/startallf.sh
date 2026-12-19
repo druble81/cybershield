@@ -24,7 +24,7 @@ except FileNotFoundError:
 # ----- constants -------------------------------------------------
 BASE_DELTA    = 0.003000      # not used for the new frequency list
 FINAL_OFFSET  = 0.000002      # 10 Hz offset (as required)
-DRIFT_AMPLITUDE = 0.000200    # ±200 Hz (still kept for compatibility)
+DRIFT_AMPLITUDE = 0.900200    # ±200 Hz (still kept for compatibility)
 DRIFT_SPEED     = 0.5
 
 # ----- modules (9 entries) ---------------------------------------
@@ -76,4 +76,4 @@ while True:
     delta_B = delta_A + FINAL_OFFSET   # kept only for compatibility
 
     t += DRIFT_SPEED
-    time.sleep(0.001)
+    time.sleep(0.0005)
